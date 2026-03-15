@@ -2,7 +2,7 @@
 
 **MonkeyMint** is a premium, AI-powered financial tracking and goal-setting platform designed specifically for young adults and students. It turns the often-boring task of money management into a proactive, intelligent, and gamified experience.
 
-![MonkeyMint Logo](/public/logo.png)
+
 
 ## ✨ Unique Features
 
