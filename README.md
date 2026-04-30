@@ -1,4 +1,4 @@
-# 🐒🍃 MonkeyMint
+# 🐒 MonkeyMint
 
 **MonkeyMint** is a premium, AI-powered financial tracking and goal-setting platform designed specifically for young adults and students. It turns the often-boring task of money management into a proactive, intelligent, and gamified experience.
 
@@ -6,26 +6,26 @@
 
 ## ✨ Unique Features
 
-### 🛡️ Monkey Shield — Proactive Protection
+###  Monkey Shield — Proactive Protection
 Our real-time transaction analyzer that acts as your financial guard. It automatically detects high-spending patterns (like expenses exceeding 80% of your income) and alerts you before your "defenses" are breached.
 
-### 🔮 Monkey See, Monkey Do — AI Simulators
+###  Monkey See, Monkey Do — AI Simulators
 Ever wondered how stopping your daily coffee habit would affect your future? Use our "What If" simulator in the **AI Assistant** to see instant impacts on your **Financial Forecast**.
-- ☕ **Stop Coffee**: See how much you'll save.
-- 🚀 **Side Hustle**: Visualize your wealth growth with extra income.
+-  **Stop Coffee**: See how much you'll save.
+-  **Side Hustle**: Visualize your wealth growth with extra income.
 
-### 📈 Smart Forecasting
+###  Smart Forecasting
 Interactive charts that predict your balance for the next 6 months. Toggle between your current path and simulated scenarios to make better financial decisions today.
 
-### 🤖 Penny the Monkey (AI Assistant)
+###  Penny the Monkey (AI Assistant)
 Your financial sidekick! Chat with Penny to get personalized advice based on your real data synced from **Supabase**. Penny knows your savings rate, your levels, and your spending habits.
 
-### 🏆 Gamified Goals & Habits
+###  Gamified Goals & Habits
 Earn XP and level up as you save! Track streaks for habits like "No unnecessary spending" and work toward major life goals with visual progress tracking.
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Frontend**: Vite + Vanilla JS (Modern, fast, and lightweight)
 - **Styling**: Vanilla CSS with custom design system tokens (Glassmorphism + Dark/Light modes)
@@ -35,7 +35,7 @@ Earn XP and level up as you save! Track streaks for habits like "No unnecessary 
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 - Node.js (v16+)
@@ -68,9 +68,9 @@ Earn XP and level up as you save! Track streaks for habits like "No unnecessary 
 
 ---
 
-## 📊 Database Schema
+##  Database Schema
 You can find the SQL schema for the required `profiles`, `transactions`, `goals`, and `habits` tables in `/supabase/schema.sql`.
 
 ---
 
-Developed with ❤️ for the next generation of smart savers.
+Developed with  for the next generation of smart savers.
